@@ -4,7 +4,7 @@
 # and update the versions below.
 
 # --- Orchestration (split packages; the umbrella `langchain` isn't needed) ---
-langchain-core==1.4.8
+langchain-core==1.4.9
 langchain-text-splitters==1.1.2
 
 # --- LLM: Anthropic Claude (generation) ---
