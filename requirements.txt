@@ -8,7 +8,7 @@ langchain-core==1.4.8
 langchain-text-splitters==1.1.2
 
 # --- LLM: Anthropic Claude (generation) ---
-langchain-anthropic==1.4.7
+langchain-anthropic==1.5.4
 
 # --- Embeddings: local by default (no API key) ---
 # For the Voyage AI backend instead, add a pinned langchain-voyageai.
