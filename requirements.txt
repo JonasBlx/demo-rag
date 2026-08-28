@@ -13,7 +13,7 @@ langchain-anthropic==1.4.7
 # --- Embeddings: local by default (no API key) ---
 # For the Voyage AI backend instead, add a pinned langchain-voyageai.
 langchain-huggingface==1.2.2
-sentence-transformers==5.6.0
+sentence-transformers==6.0.0
 
 # --- Vector store ---
 langchain-chroma==1.1.0
